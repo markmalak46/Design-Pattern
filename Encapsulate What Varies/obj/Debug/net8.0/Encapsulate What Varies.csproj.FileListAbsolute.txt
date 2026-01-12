@@ -1,0 +1,14 @@
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\bin\Debug\net8.0\Encapsulate What Varies.exe
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\bin\Debug\net8.0\Encapsulate What Varies.deps.json
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\bin\Debug\net8.0\Encapsulate What Varies.runtimeconfig.json
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\bin\Debug\net8.0\Encapsulate What Varies.dll
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\bin\Debug\net8.0\Encapsulate What Varies.pdb
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\Encapsulate What Varies.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\Encapsulate What Varies.AssemblyInfoInputs.cache
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\Encapsulate What Varies.AssemblyInfo.cs
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\Encapsulate What Varies.csproj.CoreCompileInputs.cache
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\Encapsulate What Varies.dll
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\refint\Encapsulate What Varies.dll
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\Encapsulate What Varies.pdb
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\Encapsulate What Varies.genruntimeconfig.cache
+E:\ITI\Design Pattern\Design Pattern\Encapsulate What Varies\obj\Debug\net8.0\ref\Encapsulate What Varies.dll

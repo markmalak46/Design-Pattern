@@ -1,0 +1,14 @@
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\Bridge.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\Bridge.AssemblyInfoInputs.cache
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\Bridge.AssemblyInfo.cs
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\Bridge.csproj.CoreCompileInputs.cache
+E:\ITI\Design Pattern\Design Pattern\Bridge\bin\Debug\net8.0\Bridge.exe
+E:\ITI\Design Pattern\Design Pattern\Bridge\bin\Debug\net8.0\Bridge.deps.json
+E:\ITI\Design Pattern\Design Pattern\Bridge\bin\Debug\net8.0\Bridge.runtimeconfig.json
+E:\ITI\Design Pattern\Design Pattern\Bridge\bin\Debug\net8.0\Bridge.dll
+E:\ITI\Design Pattern\Design Pattern\Bridge\bin\Debug\net8.0\Bridge.pdb
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\Bridge.dll
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\refint\Bridge.dll
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\Bridge.pdb
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\Bridge.genruntimeconfig.cache
+E:\ITI\Design Pattern\Design Pattern\Bridge\obj\Debug\net8.0\ref\Bridge.dll

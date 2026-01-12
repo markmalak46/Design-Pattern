@@ -1,0 +1,14 @@
+E:\ITI\Design Pattern\Design Pattern\Adapter\bin\Debug\net8.0\Adapter.exe
+E:\ITI\Design Pattern\Design Pattern\Adapter\bin\Debug\net8.0\Adapter.deps.json
+E:\ITI\Design Pattern\Design Pattern\Adapter\bin\Debug\net8.0\Adapter.runtimeconfig.json
+E:\ITI\Design Pattern\Design Pattern\Adapter\bin\Debug\net8.0\Adapter.dll
+E:\ITI\Design Pattern\Design Pattern\Adapter\bin\Debug\net8.0\Adapter.pdb
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\Adapter.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\Adapter.AssemblyInfoInputs.cache
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\Adapter.AssemblyInfo.cs
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\Adapter.csproj.CoreCompileInputs.cache
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\Adapter.dll
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\refint\Adapter.dll
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\Adapter.pdb
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\Adapter.genruntimeconfig.cache
+E:\ITI\Design Pattern\Design Pattern\Adapter\obj\Debug\net8.0\ref\Adapter.dll

@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ITI\\Design Pattern\\Design Pattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|e:\\iti\\design pattern\\design pattern\\bridge\u002B1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|solutionrelative:bridge\u002B1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|e:\\iti\\design pattern\\design pattern\\bridge\u002B1\\remotecontrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|solutionrelative:bridge\u002B1\\remotecontrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|e:\\iti\\design pattern\\design pattern\\bridge\u002B1\\tv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|solutionrelative:bridge\u002B1\\tv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|e:\\iti\\design pattern\\design pattern\\bridge\u002B1\\advancedremotecontrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49FB752A-AF79-4339-80AD-6D84057F834C}|Bridge\u002B1\\Bridge\u002B1.csproj|solutionrelative:bridge\u002B1\\advancedremotecontrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|e:\\iti\\design pattern\\design pattern\\bridge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|solutionrelative:bridge\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|e:\\iti\\design pattern\\design pattern\\bridge\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|solutionrelative:bridge\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|e:\\iti\\design pattern\\design pattern\\bridge\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|solutionrelative:bridge\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|e:\\iti\\design pattern\\design pattern\\bridge\\icolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|solutionrelative:bridge\\icolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|e:\\iti\\design pattern\\design pattern\\bridge\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|solutionrelative:bridge\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|e:\\iti\\design pattern\\design pattern\\bridge\\bridge.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DEA6BE7A-5FCF-4406-8150-1BB8E5D3ED57}|Bridge\\Bridge.csproj|solutionrelative:bridge\\bridge.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|e:\\iti\\design pattern\\design pattern\\adapter\\ivideoplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|solutionrelative:adapter\\ivideoplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|e:\\iti\\design pattern\\design pattern\\adapter\\googledriveadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|solutionrelative:adapter\\googledriveadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|e:\\iti\\design pattern\\design pattern\\adapter\\googledriveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|solutionrelative:adapter\\googledriveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|e:\\iti\\design pattern\\design pattern\\adapter\\youtubeplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|solutionrelative:adapter\\youtubeplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|e:\\iti\\design pattern\\design pattern\\adapter\\adapter.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|solutionrelative:adapter\\adapter.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|e:\\iti\\design pattern\\design pattern\\adapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{599327E8-5568-4BBE-932C-D24EEEC5F37D}|Adapter\\Adapter.csproj|solutionrelative:adapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7581CF6-A5E8-45C7-A3DC-0A67DF3A1DD6}|Singleton\\Singleton.csproj|e:\\iti\\design pattern\\design pattern\\singleton\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7581CF6-A5E8-45C7-A3DC-0A67DF3A1DD6}|Singleton\\Singleton.csproj|solutionrelative:singleton\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C1017A-F8CB-4D5F-A53B-3AB195EE8DD0}|Encapsulate What Varies\\Encapsulate What Varies.csproj|e:\\iti\\design pattern\\design pattern\\encapsulate what varies\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C1017A-F8CB-4D5F-A53B-3AB195EE8DD0}|Encapsulate What Varies\\Encapsulate What Varies.csproj|solutionrelative:encapsulate what varies\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C1017A-F8CB-4D5F-A53B-3AB195EE8DD0}|Encapsulate What Varies\\Encapsulate What Varies.csproj|e:\\iti\\design pattern\\design pattern\\encapsulate what varies\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C1017A-F8CB-4D5F-A53B-3AB195EE8DD0}|Encapsulate What Varies\\Encapsulate What Varies.csproj|solutionrelative:encapsulate what varies\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TV.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\TV.cs",
+              "RelativeDocumentMoniker": "Bridge\u002B1\\TV.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\TV.cs",
+              "RelativeToolTip": "Bridge\u002B1\\TV.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T21:03:42.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdvancedRemoteControle.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\AdvancedRemoteControle.cs",
+              "RelativeDocumentMoniker": "Bridge\u002B1\\AdvancedRemoteControle.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\AdvancedRemoteControle.cs",
+              "RelativeToolTip": "Bridge\u002B1\\AdvancedRemoteControle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:54:31.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RemoteControle.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\RemoteControle.cs",
+              "RelativeDocumentMoniker": "Bridge\u002B1\\RemoteControle.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\RemoteControle.cs",
+              "RelativeToolTip": "Bridge\u002B1\\RemoteControle.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:46:17.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\Program.cs",
+              "RelativeDocumentMoniker": "Bridge\u002B1\\Program.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\u002B1\\Program.cs",
+              "RelativeToolTip": "Bridge\u002B1\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:38:10.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Square.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Square.cs",
+              "RelativeDocumentMoniker": "Bridge\\Square.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Square.cs",
+              "RelativeToolTip": "Bridge\\Square.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:18:38.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Circle.cs",
+              "RelativeDocumentMoniker": "Bridge\\Circle.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Circle.cs",
+              "RelativeToolTip": "Bridge\\Circle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:18:38.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IColor.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\IColor.cs",
+              "RelativeDocumentMoniker": "Bridge\\IColor.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\IColor.cs",
+              "RelativeToolTip": "Bridge\\IColor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:14:42.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Shape.cs",
+              "RelativeDocumentMoniker": "Bridge\\Shape.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Shape.cs",
+              "RelativeToolTip": "Bridge\\Shape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T20:10:46.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Bridge",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Bridge.csproj",
+              "RelativeDocumentMoniker": "Bridge\\Bridge.csproj",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Bridge.csproj",
+              "RelativeToolTip": "Bridge\\Bridge.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-06T19:59:27.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Adapter",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\Adapter.csproj",
+              "RelativeDocumentMoniker": "Adapter\\Adapter.csproj",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\Adapter.csproj",
+              "RelativeToolTip": "Adapter\\Adapter.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-06T19:12:01.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Program.cs",
+              "RelativeDocumentMoniker": "Bridge\\Program.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Bridge\\Program.cs",
+              "RelativeToolTip": "Bridge\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T16:39:09.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\Program.cs",
+              "RelativeDocumentMoniker": "Adapter\\Program.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\Program.cs",
+              "RelativeToolTip": "Adapter\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T16:29:49.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GoogleDriveAdapter.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\GoogleDriveAdapter.cs",
+              "RelativeDocumentMoniker": "Adapter\\GoogleDriveAdapter.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\GoogleDriveAdapter.cs",
+              "RelativeToolTip": "Adapter\\GoogleDriveAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T16:14:00.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GoogleDriveService.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\GoogleDriveService.cs",
+              "RelativeDocumentMoniker": "Adapter\\GoogleDriveService.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\GoogleDriveService.cs",
+              "RelativeToolTip": "Adapter\\GoogleDriveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T16:05:26.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "YouTubePlayer.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\YouTubePlayer.cs",
+              "RelativeDocumentMoniker": "Adapter\\YouTubePlayer.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\YouTubePlayer.cs",
+              "RelativeToolTip": "Adapter\\YouTubePlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T15:58:28.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IVideoPlayer.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\IVideoPlayer.cs",
+              "RelativeDocumentMoniker": "Adapter\\IVideoPlayer.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Adapter\\IVideoPlayer.cs",
+              "RelativeToolTip": "Adapter\\IVideoPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T15:56:59.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Singleton\\Program.cs",
+              "RelativeDocumentMoniker": "Singleton\\Program.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Singleton\\Program.cs",
+              "RelativeToolTip": "Singleton\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T15:32:17.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Encapsulate What Varies\\Order.cs",
+              "RelativeDocumentMoniker": "Encapsulate What Varies\\Order.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Encapsulate What Varies\\Order.cs",
+              "RelativeToolTip": "Encapsulate What Varies\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T14:53:08.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI\\Design Pattern\\Design Pattern\\Encapsulate What Varies\\Program.cs",
+              "RelativeDocumentMoniker": "Encapsulate What Varies\\Program.cs",
+              "ToolTip": "E:\\ITI\\Design Pattern\\Design Pattern\\Encapsulate What Varies\\Program.cs",
+              "RelativeToolTip": "Encapsulate What Varies\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T13:38:15.729Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
